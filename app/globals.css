@@ -54,6 +54,12 @@ main {
   margin: 0 auto;
 }
 
+header.gov .inner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
 header.gov h1 {
   font-size: 1.25rem;
 }

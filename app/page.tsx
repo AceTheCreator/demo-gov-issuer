@@ -5,8 +5,12 @@ export default function Home() {
     <>
       <header className="gov">
         <div className="inner">
-          <h1>Demo Government · Digital ID Office</h1>
-          <p>Issue a test personal identity document (PID) into your EUDI wallet</p>
+          {/* eslint-disable-next-line @next/next/no-img-element -- small static SVG */}
+          <img src="/logo.svg" alt="" width={44} height={44} />
+          <div>
+            <h1>Demo Government · Digital ID Office</h1>
+            <p>Issue a test personal identity document (PID) into your EUDI wallet</p>
+          </div>
         </div>
       </header>
       <main>
