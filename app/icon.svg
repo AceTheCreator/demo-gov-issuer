@@ -1,15 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <title>Demo Government</title>
-  <!-- Shield -->
-  <path d="M32 3 L56 11 V30 C56 45 45.5 55.5 32 61 C18.5 55.5 8 45 8 30 V11 Z" fill="#003399" stroke="#ffcc00" stroke-width="3" stroke-linejoin="round"/>
-  <!-- Public building: roof, columns, base -->
-  <path d="M32 15 L46 23 H18 Z" fill="#ffffff"/>
-  <rect x="19" y="24.5" width="26" height="2.5" fill="#ffffff"/>
-  <rect x="21" y="28.5" width="3.5" height="13" fill="#ffffff"/>
-  <rect x="27" y="28.5" width="3.5" height="13" fill="#ffffff"/>
-  <rect x="33.5" y="28.5" width="3.5" height="13" fill="#ffffff"/>
-  <rect x="39.5" y="28.5" width="3.5" height="13" fill="#ffffff"/>
-  <rect x="18" y="43" width="28" height="3.5" fill="#ffffff"/>
-  <!-- Seal -->
-  <circle cx="32" cy="20.5" r="1.8" fill="#ffcc00"/>
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="30" height="34" viewBox="0 0 30 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Shield mark" clip-path="url(#clip0_0_50)">
+<path id="Vector" d="M0 0H30V17C30 26.5 22.5 31.8 15 34C7.5 31.8 0 26.5 0 17V0Z" fill="#0B3A75"/>
+<path id="Vector_2" d="M16.5 5H13.5V8H16.5V5Z" fill="white"/>
+<path id="Vector_3" d="M16 9.5H14V25.5H16V9.5Z" fill="white"/>
+<path id="Vector_4" d="M5 10L12.5 12V14.5L5 12.5V10Z" fill="white"/>
+<path id="Vector_5" d="M6.5 14.5L12.5 16.2V18.7L6.5 17V14.5Z" fill="white"/>
+<path id="Vector_6" d="M8 19L12.5 20.4V22.9L8 21.5V19Z" fill="white"/>
+<path id="Vector_7" d="M25 10L17.5 12V14.5L25 12.5V10Z" fill="white"/>
+<path id="Vector_8" d="M23.5 14.5L17.5 16.2V18.7L23.5 17V14.5Z" fill="white"/>
+<path id="Vector_9" d="M22 19L17.5 20.4V22.9L22 21.5V19Z" fill="white"/>
+</g>
+<defs>
+<clipPath id="clip0_0_50">
+<rect width="30" height="34" fill="white"/>
+</clipPath>
+</defs>
 </svg>
