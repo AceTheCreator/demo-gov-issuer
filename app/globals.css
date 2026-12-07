@@ -868,3 +868,42 @@ code {
   .welcome-steps p { font-size: 16px; }
   .welcome-cta { padding: 20px 32px; font-size: 19px; }
 }
+
+/*
+ * Desktop: the welcome page is exactly one screen. --s is one design pixel
+ * of the 1920 × 960 frame, scaled by whichever of width and height is
+ * tighter.
+ */
+@media (min-width: 1000px) {
+  .welcome {
+    --s: min(calc(100vw / 1920), calc(100svh / 960));
+    height: 100svh; min-height: 540px;
+  }
+  .welcome-header { padding-top: calc(80 * var(--s)); }
+  .welcome-logo img { width: max(30px, calc(46 * var(--s))); }
+  .welcome-logo .logo-divider { height: max(36px, calc(54 * var(--s))); }
+  .welcome-logo .logo-name { font-size: max(19px, calc(32 * var(--s))); }
+  .welcome-logo .logo-sub { font-size: max(13px, calc(20 * var(--s))); }
+  .welcome-main {
+    min-height: 0; padding-block: calc(48 * var(--s)) calc(44 * var(--s));
+    grid-template-columns: minmax(0, 1fr) max(340px, calc(640 * var(--s)));
+  }
+  .welcome-step { font-size: max(13px, calc(18 * var(--s))); }
+  .welcome h1 { margin-top: calc(12 * var(--s)); font-size: max(44px, calc(124 * var(--s))); }
+  .welcome-lead { margin-top: calc(24 * var(--s)); font-size: max(16px, calc(26 * var(--s))); }
+  .welcome-note { margin-top: calc(24 * var(--s)); padding: calc(12 * var(--s)) calc(20 * var(--s)); font-size: max(13px, calc(16 * var(--s))); }
+  .welcome-cta {
+    margin-top: calc(36 * var(--s)); padding: max(14px, calc(22 * var(--s))) max(26px, calc(40 * var(--s)));
+    font-size: max(16px, calc(22 * var(--s)));
+  }
+  .welcome-links { margin-top: calc(26 * var(--s)); font-size: max(14px, calc(17 * var(--s))); }
+
+  .welcome-steps { --num: max(36px, calc(52 * var(--s))); padding: calc(44 * var(--s)); }
+  .welcome-steps h2 { font-size: max(13px, calc(17 * var(--s))); }
+  .welcome-steps ol { margin-top: calc(24 * var(--s)); gap: calc(28 * var(--s)); }
+  .welcome-steps li { grid-template-columns: var(--num) minmax(0, 1fr); gap: calc(22 * var(--s)); }
+  .welcome-steps li:not(:last-child)::before { left: calc(var(--num) / 2 - 1px); top: var(--num); bottom: calc(-28 * var(--s)); }
+  .welcome-num { width: var(--num); height: var(--num); font-size: max(15px, calc(20 * var(--s))); }
+  .welcome-steps h3 { font-size: max(17px, calc(24 * var(--s))); }
+  .welcome-steps p { font-size: max(14px, calc(18 * var(--s))); }
+}
