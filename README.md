@@ -14,3 +14,6 @@ npm run dev                  # http://localhost:3000
 - Each QR code is a single-use offer (10 minutes). Never open or preview the
   offer URL yourself: the first fetch consumes it.
 - The client secret stays on the server (`lib/eudiplo.ts`); the browser only talks to `/api/offers`.
+
+`/` is the demo intro (demo 03 of 03); the issuer is at `/issue`.
+`DEMO_HUB_URL` sets the intro's links to the demo overview.
