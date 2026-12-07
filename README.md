@@ -10,7 +10,7 @@ The app is part of the EUDIPLO demo set. Its intro page links to the demo
 overview and to the next demo. To try the whole demo set without running it
 yourself, see the [deployed demo suite](https://eudi.solutions).
 
-Need help running EUDIPLO in production or connecting it to your services?
+> Need help running EUDIPLO in production or connecting it to your services?
 [Support & Care for EUDIPLO](https://open-elements.com/eudiplo) offers support,
 integration, and further development from active contributors to the project.
 
