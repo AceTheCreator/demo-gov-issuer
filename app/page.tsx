@@ -16,8 +16,9 @@ const steps: { icon: IconName; title: string; text: string }[] = [
 
 /** Intro of the demo: what it shows, then on to the issuer. */
 export default async function Intro() {
-  await connection(); // read the URL at request time, not at build time
+  await connection(); // read the URLs at request time, not at build time
   const hubUrl = process.env.DEMO_HUB_URL ?? "http://localhost:3003";
+  const nextUrl = process.env.NEXT_DEMO_URL ?? "http://localhost:3001";
 
   return (
     <div className="welcome">
@@ -35,7 +36,7 @@ export default async function Intro() {
 
       <main className="wrap welcome-main">
         <div className="welcome-copy">
-          <p className="welcome-step">EUDIPLO demo 03 / 03 · The starting point</p>
+          <p className="welcome-step">EUDIPLO demo 01 / 03 · The starting point</p>
           <h1>Demo Government</h1>
           <p className="welcome-lead">
             Issues a test identity into the EU Digital Identity Wallet, standing in for a national authority. Every
@@ -52,8 +53,8 @@ export default async function Intro() {
             <a href={hubUrl}>
               <span aria-hidden="true">←</span> Back to overview
             </a>
-            <a href={hubUrl} className="welcome-end">
-              End of tour · Overview <span aria-hidden="true">→</span>
+            <a href={nextUrl} className="welcome-end">
+              Next: Neon Nights <span aria-hidden="true">→</span>
             </a>
           </nav>
         </div>

@@ -15,5 +15,6 @@ npm run dev                  # http://localhost:3000
   offer URL yourself: the first fetch consumes it.
 - The client secret stays on the server (`lib/eudiplo.ts`); the browser only talks to `/api/offers`.
 
-`/` is the demo intro (demo 03 of 03); the issuer is at `/issue`.
-`DEMO_HUB_URL` sets the intro's links to the demo overview.
+`/` is the demo intro (demo 01 of 03, the start of the tour); the issuer is
+at `/issue`. `DEMO_HUB_URL` and `NEXT_DEMO_URL` set the intro's links to
+the demo overview and the next demo (Neon Nights).
